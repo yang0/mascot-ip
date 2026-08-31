@@ -1,0 +1,12 @@
+# Generated assets and run outputs (kept local; never publish)
+outputs/
+scweet_state.db
+
+# Local/runtime files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
